@@ -5,9 +5,7 @@
 😃Passionate about learning and working with new tech. <br/><br/>
 🤔I love building interesting and amazing products that serve a great deal of purpose. <br/><br/>
 📫 How to reach me: zeepeng@163.com <br/><br/>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=P2hemia&count_private=true&show_icons=true&theme=dark" />
-</a>
+
 
 
 
